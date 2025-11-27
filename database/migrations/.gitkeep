@@ -1,0 +1,5 @@
+# Alembic migrations will be stored here
+# Run: alembic init migrations
+# Then: alembic revision --autogenerate -m "Initial migration"
+# Finally: alembic upgrade head
+
